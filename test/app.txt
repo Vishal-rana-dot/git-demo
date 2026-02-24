@@ -1,2 +1,2 @@
 Hii Vishal kese ho 
-echo "i am fine"
+echo "i am fine" ok 
